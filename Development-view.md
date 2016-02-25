@@ -3,3 +3,7 @@
 In order to make tests / implementation usecases are extracted from [[Functional view]]
 
 ![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/2uc-trips.png)
+
+# Test cases
+
+[uc8 Post the trip](https://github.com/vilnius/vilnius-carpool/blob/master/src/tests/cucumber/features/uc8-post-trip.feature)
