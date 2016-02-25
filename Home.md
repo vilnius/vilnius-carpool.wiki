@@ -1,6 +1,6 @@
 # Terms 
-Rider 
-Driver 
+* Rider 
+* Driver 
 
 # Use cases
 
