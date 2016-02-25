@@ -6,4 +6,4 @@ In order to make tests / implementation usecases are extracted from [[Functional
 
 # Test cases
 
-[uc8 Post the trip](https://github.com/vilnius/vilnius-carpool/blob/master/src/tests/cucumber/features/uc8-post-trip.feature)
+[uc8.1 Post the trip](https://github.com/vilnius/vilnius-carpool/blob/master/src/tests/cucumber/features/uc8-post-trip.feature)
