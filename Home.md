@@ -1,3 +1,7 @@
+# Terms 
+Rider 
+Driver 
+
 # Use cases
 
 
