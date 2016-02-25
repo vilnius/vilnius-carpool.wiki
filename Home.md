@@ -1,3 +1,5 @@
+[[Functional view]]
+
 # Terms 
 * Rider 
 * Driver 
