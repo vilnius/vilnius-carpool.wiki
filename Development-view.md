@@ -8,7 +8,7 @@ In order to make tests / implementation usecases are extracted from [[Functional
 
 Business use cases above are augmented with system use cases 
 
-![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/2ucs-trips.png)
+[![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/2ucs-trips.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/2ucs-trips.png)
 
 
 # Test cases
