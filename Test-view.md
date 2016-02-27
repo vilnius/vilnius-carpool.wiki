@@ -1,0 +1,1 @@
+Tests are organized accoring [UI, Service, Unit pyramyd](https://www.mountaingoatsoftware.com/blog/the-forgotten-layer-of-the-test-automation-pyramid)
