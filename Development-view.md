@@ -14,3 +14,7 @@ Business use cases above are augmented with system use cases
 # Test cases
 
 [uc8.1 Post the trip](https://github.com/vilnius/vilnius-carpool/blob/master/src/tests/cucumber/features/uc8-post-trip.feature)
+
+# Concept diagram
+
+[![](https://github.com/vilnius/vilnius-carpool/blob/master/docs/umlPics/5cc-components.png)](https://github.com/vilnius/vilnius-carpool/blob/master/docs/umlPics/5cc-components.png)
