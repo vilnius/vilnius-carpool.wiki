@@ -2,7 +2,7 @@ Following resources are exposed through REST api:
 [![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/1cl-rest-api.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/1cl-rest-api.png)
 
 
-This means doing i.e. get 
+This means doing i.e. GET 
 http://arciau.lt/api/user/location
 
 Following result 
