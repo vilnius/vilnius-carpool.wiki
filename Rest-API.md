@@ -5,7 +5,7 @@ Following resources are exposed through REST api:
 This means doing i.e. GET 
 http://arciau.lt/api/user/location
 
-Following result 
+
 `
 {"loc":[25.26246500000002,54.6779097],"time":"2016-03-08T04:47:43.860Z","user":"HX8jY2bnYWGoHB7Em"}
 ` 
