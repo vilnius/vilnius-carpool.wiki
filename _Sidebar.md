@@ -1,3 +1,6 @@
-[[Architecture]]
+Architecture
 
-[[Development view]]
+* [[Functional view]]
+
+* [[Development view]]
+
