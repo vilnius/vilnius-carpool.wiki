@@ -10,7 +10,9 @@ Business use cases above are augmented with system use cases
 
 [![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/2ucs-trips.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/2ucs-trips.png)
 
+# View states - wireframe
 
+[![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/mvp-screen-states.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/mvp-screen-states.png)
 # Test cases
 
 [uc8.1 Post the trip](https://github.com/vilnius/vilnius-carpool/blob/master/src/tests/cucumber/features/uc8-post-trip.feature)
