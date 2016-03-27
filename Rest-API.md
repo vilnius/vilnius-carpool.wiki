@@ -20,7 +20,7 @@ token - access token
 # Resources
 
 This means doing i.e. GET 
-http://arciau.lt/api/user/<userId>/location&access_token
+http://arciau.lt/api/user/userId/location&access_token
 where 
 access_token should be retrieved by authentication 
 
