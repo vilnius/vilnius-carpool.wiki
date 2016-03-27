@@ -4,8 +4,25 @@ Following resources are exposed through REST api:
 [![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/1cl-rest-api.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/1cl-rest-api.png)
 
 
+# Authentication
+To access most of the resources token is required. Process of getting it:
+[![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/7sq-api-authentication.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/7sq-api-authentication.png)
+
+try 
+[http://arciau.meteor.com/api/access_token?username=user1@tiktai.lt&password=aaa](http://arciau.meteor.com/api/access_token?username=user1@tiktai.lt&password=aaa)
+
+it returns 
+`{"id":"unRmgGNu5EqWFKLqW","token":"iHpAUpliFUNPjdJzQpYfFMkDAjaFLmOwmm_QxAVTBiW"}`
+where 
+id - userId
+token - access token
+
+# Resources
+
 This means doing i.e. GET 
-http://arciau.lt/api/user/location
+http://arciau.lt/api/user/<userId>/location&access_token
+where 
+access_token should be retrieved by authentication 
 
 
 `
