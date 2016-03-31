@@ -26,11 +26,11 @@ POST http://arciau.lt/api/account
 
 with body data
 
-username: should be user email
+`username: should be user email`
 
-password: users password
+`password: user's password`
 
-name: Users name to be displayed
+`name: Users name to be displayed`
 
 ## Location
 This means doing i.e. GET 
