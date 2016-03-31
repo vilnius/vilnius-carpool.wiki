@@ -23,9 +23,13 @@ token - access token
 For registering new users
 
 POST http://arciau.lt/api/account
+
 with body data
+
 username: should be user email
+
 password: users password
+
 name: Users name to be displayed
 
 ## Location
