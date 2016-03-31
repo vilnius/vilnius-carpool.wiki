@@ -1,5 +1,4 @@
 
-
 Following resources are exposed through REST api:
 [![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/1cl-rest-api.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/1cl-rest-api.png)
 
@@ -19,6 +18,17 @@ token - access token
 
 # Resources
 
+## Accounts
+
+For registering new users
+
+POST http://arciau.lt/api/account
+with body data
+username: should be user email
+password: users password
+name: Users name to be displayed
+
+## Location
 This means doing i.e. GET 
 http://arciau.lt/api/user/userId/location&access_token
 where 
