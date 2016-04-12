@@ -44,3 +44,12 @@ access_token should be retrieved by authentication
 ` 
 
 is returned
+
+POST /api/user/:userId/location
+
+with body json 
+
+`
+{"loc":[25.26246500000002,54.6779097]}
+`
+Stores data for the userId
