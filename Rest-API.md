@@ -33,8 +33,7 @@ with body data
 `name: Users name to be displayed`
 
 ## Location
-This means doing i.e. GET 
-http://arciau.lt/api/user/userId/location&access_token
+> GET http://arciau.lt/api/user/userId/location&access_token
 where 
 access_token should be retrieved by authentication 
 
