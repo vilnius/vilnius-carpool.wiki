@@ -34,17 +34,20 @@ with body data
 
 ## Location
 > GET http://arciau.lt/api/user/userId/location&access_token
+
 where 
-access_token should be retrieved by authentication 
+`
+access_token: should be retrieved by authentication 
+`
 
-
+returns
 `
 {"loc":[25.26246500000002,54.6779097],"time":"2016-03-08T04:47:43.860Z","user":"HX8jY2bnYWGoHB7Em"}
 ` 
 
-is returned
 
-POST /api/user/:userId/location
+
+> POST /api/user/:userId/location
 
 with body json 
 
