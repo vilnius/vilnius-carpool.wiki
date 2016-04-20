@@ -1,0 +1,1 @@
+Source controll process based on [github flow](http://scottchacon.com/2011/08/31/github-flow.html) should be used
