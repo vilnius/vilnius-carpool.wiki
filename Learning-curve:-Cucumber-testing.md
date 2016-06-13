@@ -72,5 +72,6 @@ module.exports = function() {
 ```
 
 run it
-`cucumberjs`
-
+```
+cucumberjs
+```
