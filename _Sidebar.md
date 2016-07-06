@@ -10,4 +10,4 @@
 
 ## Process view
 * [[Development process]]
-
+* [[Configuration setup]]
