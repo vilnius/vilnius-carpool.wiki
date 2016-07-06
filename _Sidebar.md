@@ -1,4 +1,5 @@
 # Architecture
+* [[Manifesto]]
 
 ## Business view
 * [[Functional view]]
