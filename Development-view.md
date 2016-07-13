@@ -1,3 +1,7 @@
+Development view is described in UML way, increasing implementation details through following views:
+* Use cases
+* States, representing workflow
+
 # Use cases
 
 In order to make tests / implementation usecases are extracted from [[Functional view]]
@@ -12,13 +16,7 @@ Business use cases above are augmented with system use cases
 
 # View states - wireframe
 
-## Development screens
 
-[![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/mvp-screen-states.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/mvp-screen-states.png)
-
-## Material-UI screens
-
-[![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/6st-screen-worklfow-mui.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/master/docs/umlPics/6st-screen-worklfow-mui.png)
 
 # Test cases
 
