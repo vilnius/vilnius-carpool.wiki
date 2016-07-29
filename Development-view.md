@@ -26,6 +26,7 @@ Business use cases above are augmented with system use cases
 
 ## ConfirmDrive 
 
+ConfirmRide shows your drive and requesting rider. The difference from YourDrive is that YourDrive might be recurrent - confirmation should be done on specific drive.
 [172](https://github.com/vilnius/vilnius-carpool/issues/172)
 
 # Test cases
