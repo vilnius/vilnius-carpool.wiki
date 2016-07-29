@@ -18,9 +18,9 @@ Business use cases above are augmented with system use cases
 
 [![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/develop/docs/wireframe/0.1.14/match-request-confirm.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/develop/docs/wireframe/0.1.14/match-request-confirm.png)
 
-1. Do we need Requests tab (Pagal idėją driveris įvedą tripą ir laukia notifications, ne jo darbas ieškoti riderių)
-2. Ištrinti My Trips lange Drive ir Ride tabus - Mažiau screenų/clickų. O vistiek beveik niekas neturės vienu metu sukūręs >5 aktyvių Rides + Drives. (Beje šiaip pastebėjimas manau per mažai mes koncentruoti į naujai atėjusio žmogaus UX, o būtent tai turėtų būti prioritetas)
-3. TripInfo screenai - Dalykai kuriuos reikia susitarti: Kokie kelionės taškai pažymėti žemėlapyje (ir analogiškai po juo), kokio žmogaus paveiksliuką rodom ir ką rodom po TripInfo
+1. Do we need Requests tab (Drivers will not search for the riders - they will enter the trip and expect to get requests)
+2. Do we need Drive and Ride tabs in My Trips? There wouln't be >5 active Rides + Drives. (we should focus on new users first)
+3. TripInfo component - we need to agree what to show on map and below it:
  3.1 YourRide:
    - Picture - Driver
    - Trip points - Your start point, stop where you join trip, stop where you leave trip, your finish point
@@ -47,7 +47,7 @@ Business use cases above are augmented with system use cases
 ConfirmRide shows your drive and requesting rider. The difference from YourDrive is that YourDrive might be recurrent - confirmation should be done on specific drive.
 [172](https://github.com/vilnius/vilnius-carpool/issues/172)
 
-4. Ar reikia DriveConfirm screeno - gavus notificationa kad kažkas requestiną ride vienas iš mygtukų confirm iškart paconfirmina tripą. Tam alternatyva spausti review. Klausimas kur nuveda mygtukas review. Manau kad paspaudus review  puikiai tinka YourDrive screenas, papildomo DriveConfirm screeno nereikia. Recurring trip atveju, gal tiesiog paspaudus review galima rodyti DriveConfirm screeną su tripo statusu būtent tą dieną?
+4. Do we need DriveConfirm screen? - (gavus notificationa kad kažkas requestiną ride vienas iš mygtukų confirm iškart paconfirmina tripą. Tam alternatyva spausti review. Klausimas kur nuveda mygtukas review. Manau kad paspaudus review  puikiai tinka YourDrive screenas, papildomo DriveConfirm screeno nereikia. Recurring trip atveju, gal tiesiog paspaudus review galima rodyti DriveConfirm screeną su tripo statusu būtent tą dieną?)
 
 # Test cases
 
