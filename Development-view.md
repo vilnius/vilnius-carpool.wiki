@@ -22,21 +22,7 @@ Business use cases above are augmented with system use cases
 
 2. [Do we need Drive and Ride tabs in My Trips](https://github.com/vilnius/vilnius-carpool/issues/195)
 
-3. TripInfo component - we need to agree what to show on map and below it:
- 3.1 YourRide:
-   - Picture - Driver
-   - Trip points - Your start point, stop where you join trip, stop where you leave trip, your finish point
-   - Stuff at bottom - Leave Ride button? Information about other passengers?
- 3.2 RideRequest:
-   - Picture - Driver
-   - Trip points - If your trip start and end points not known then it should show trip start point, end point and all stops else same as RideRequest
-   - Stuff at bottom - Request Ride button. Something else?
- 3.3 YourDrive:
-   - Picture - Your own picture?
-   - Trip points - Trip start point, end point and all stops where you have to pick up people (both confirmed and requests, maybe show different colors for confirmed and requests, maybe show numbers next to stops how many people you need to pick up?)
-   - Stuff at bottom - List of all confirmed people? List of all requests with accept/reject buttons?
-   - What happens when drive is not recurring?
-
+3. [TripInfo component - we need to agree what to show on map and below it](https://github.com/vilnius/vilnius-carpool/issues/177)
 
 ## YourRide
 
