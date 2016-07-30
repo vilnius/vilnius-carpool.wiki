@@ -18,7 +18,8 @@ Business use cases above are augmented with system use cases
 
 [![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/develop/docs/wireframe/0.1.14/match-request-confirm.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/develop/docs/wireframe/0.1.14/match-request-confirm.png)
 
-1. Do we need Requests tab (Drivers will not search for the riders - they will enter the trip and expect to get requests)
+[Do we need Requests tab](https://github.com/vilnius/vilnius-carpool/issues/194)
+
 2. Do we need Drive and Ride tabs in My Trips? There wouln't be >5 active Rides + Drives. (we should focus on new users first)
 3. TripInfo component - we need to agree what to show on map and below it:
  3.1 YourRide:
