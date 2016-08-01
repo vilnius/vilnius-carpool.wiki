@@ -16,7 +16,7 @@ Business use cases above are augmented with system use cases
 
 # View states - wireframe
 
-[![](https://raw.githubusercontent.com/vilnius/vilnius-carpool/develop/docs/wireframe/0.1.14/match-request-confirm.png)](https://raw.githubusercontent.com/vilnius/vilnius-carpool/develop/docs/wireframe/0.1.14/match-request-confirm.png)
+[![](https://github.com/vilnius/vilnius-carpool/raw/develop/docs/wireframe/0.1.14/match-request-confirm.png)](https://github.com/vilnius/vilnius-carpool/raw/develop/docs/wireframe/0.1.14/match-request-confirm.png)
 
 1. [Do we need Requests tab](https://github.com/vilnius/vilnius-carpool/issues/194)
 
