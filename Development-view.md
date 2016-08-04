@@ -33,7 +33,8 @@ Business use cases above are augmented with system use cases
 ## ConfirmDrive 
 
 ConfirmRide shows your drive and requesting rider. The difference from YourDrive is that YourDrive might be recurrent - confirmation should be done on specific drive.
-[172](https://github.com/vilnius/vilnius-carpool/issues/172)
+
+[DriveConfirm screen should show icon of the rider #172](https://github.com/vilnius/vilnius-carpool/issues/172)
 
 4. Do we need DriveConfirm screen? - (gavus notificationa kad kažkas requestiną ride vienas iš mygtukų confirm iškart paconfirmina tripą. Tam alternatyva spausti review. Klausimas kur nuveda mygtukas review. Manau kad paspaudus review  puikiai tinka YourDrive screenas, papildomo DriveConfirm screeno nereikia. Recurring trip atveju, gal tiesiog paspaudus review galima rodyti DriveConfirm screeną su tripo statusu būtent tą dieną?)
 
